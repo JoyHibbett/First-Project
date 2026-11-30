@@ -9,13 +9,13 @@ public class GameOver : MonoBehaviour
 {
     //variables
 
-    Image image;
+    SpriteRenderer image;
 
     public static bool playerDied;
     void Start()
     {
         playerDied = false;
-        image = GetComponent<Image>();
+        image = GetComponent<SpriteRenderer>();
     }
 
     void Update()

@@ -9,17 +9,21 @@ public class GameWin : MonoBehaviour
 {
     //variables
 
-    Image image;
+    SpriteRenderer image;
 
     public static bool playerWon;
     void Start()
     {
         playerWon = false;
-        image = GetComponent<Image>();
+        image = GetComponent<SpriteRenderer>();
+        image.enabled = false;
     }
 
     void Update()
     {
-        image.enabled = playerWon;
+        if (playerWon == true)
+        {
+            image.enabled = true;
+        }
     }
 }

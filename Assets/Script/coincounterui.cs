@@ -14,11 +14,12 @@ public class coincounterui : MonoBehaviour
     void Start()
     {
         scoreText = GetComponent<TMP_Text>();
-
+        print("scoretext=" + scoreText);
         
     }
     void Update()
     {
+
         scoreText.text = "Coins: " + score.ToString();
 
     }
